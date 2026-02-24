@@ -1,0 +1,5 @@
+[project]
+name = "tinkoff"
+version = "0.1.1"
+description = "Tinkoff namespace stub (quarantined on PyPI)"
+requires-python = ">=3.12"

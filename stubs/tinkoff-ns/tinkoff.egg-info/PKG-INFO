@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: tinkoff
+Version: 0.1.1
+Summary: Tinkoff namespace stub (quarantined on PyPI)
+Requires-Python: >=3.12
